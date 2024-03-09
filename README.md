@@ -6,6 +6,3 @@
 - 💬 Ask me about Backend[Go,Java,Python,Node.Js],Scalability,LLD,HLD,System-Design 
 - 📫 How to reach me: https://www.linkedin.com/in/uday-bk/ 
 - ⚡ Admiration: Cosmos
-
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=udaynbausj&theme=dark&count_private=true&show_icons=true)
